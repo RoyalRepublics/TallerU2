@@ -1,21 +1,5 @@
 # Aplicación de consistencia transaccional en servicios distribuidos
 
-Este documento contiene la información en bruto necesaria para desarrollar el informe de laboratorio, estructurada exactamente según la plantilla solicitada.
-
----
-
-## 1. Portada
-
-**Institución:** [Nombre de tu Institución]
-**Carrera:** [Nombre de tu Carrera]
-**Asignatura:** Arquitectura de Aplicaciones Distribuidas / Sistemas Distribuidos
-**Actividad:** Aplicación de consistencia transaccional en servicios distribuidos
-**Estudiante:** [Tu Nombre]
-**Docente:** [Nombre del Docente]
-**Curso:** [Tu Curso]
-**NRC:** [Número de NRC]
-**Fecha de entrega:** [Fecha]
-
 ---
 
 ## 2. Introducción
@@ -241,8 +225,7 @@ En esta etapa se logró documentar e implementar una prueba de concepto completa
 
 ## 16. Anexos
 
-**Enlace al Repositorio Público:** [Aquí debes colocar tu link de Github, ejemplo: `https://github.com/usuario/Aplicacion-Consistencia-Transaccional`]
-
+**Enlace al Repositorio Público:** 
 **Instrucciones de Ejecución:**
 Para ejecutar la solución localmente, sigue estos pasos:
 1. Asegúrate de tener instalado Node.js en tu sistema.
@@ -254,4 +237,4 @@ Para ejecutar la solución localmente, sigue estos pasos:
 7. Cambia el ID de Usuario en una de las ventanas.
 8. Intenta hacer clic en el mismo ticket en ambas ventanas lo más rápido posible para probar el control de concurrencia y observar la actualización en tiempo real mediante WebSockets.
 
-*(Aquí debes adjuntar en tu PDF final las capturas de pantalla de la interfaz funcionando, mostrando el ticket disponible, el ticket en procesamiento, y luego reservado)*
+
